@@ -1,0 +1,8 @@
+PyQt5
+yt-dlp
+python-vlc
+wikipedia
+pyttsx3
+pvporcupine
+pyaudio
+SpeechRecognition
